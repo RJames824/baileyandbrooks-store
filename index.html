@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bailey &amp; Brooks | Wheelchair Division</title>
+<meta name="description" content="20 years in a wheelchair. Things I use. Things I've made. Things I want to make. Things I want.">
+<meta property="og:title" content="Bailey &amp; Brooks | Wheelchair Division">
+<meta property="og:description" content="Things I use. Things I've made. Things I want to make. Things I want.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://store.baileyandbrooks.com/">
+<meta property="og:image" content="https://store.baileyandbrooks.com/images/share-wd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://store.baileyandbrooks.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111214;--soft:#5b5f66;--mid:#3b3e44;--line:#e3e3e8;--line2:#dcdce1;--grey:#f5f5f7;--lime:#95FF00;--green:#2f6b00;--pad:clamp(22px,6.6vw,96px)}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Archivo,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;font-size:clamp(17px,1.32vw,19px);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.inner{max-width:1440px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e6e6ea}
+nav .inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:clamp(10px,1.4vw,18px);line-height:1}
+.brand img{display:block;height:clamp(34px,3.9vw,52px);width:auto}
+.brand .div{font-weight:800;font-size:clamp(11px,1.05vw,14px);letter-spacing:.14em;text-transform:uppercase;color:var(--green);border-left:2px solid var(--line2);padding-left:clamp(10px,1.4vw,18px);white-space:nowrap}
+nav ul{display:flex;gap:clamp(16px,2.4vw,34px);list-style:none;font-size:17px;font-weight:600;align-items:center;color:var(--mid)}
+nav ul a:hover{color:#000}
+.cta{display:inline-block;background:var(--lime);color:var(--ink);font-weight:800;padding:8px 18px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--ink);white-space:nowrap}
+h1,h2,h3{font-weight:700;letter-spacing:-.03em}
+h1{font-size:min(112px,13vw);line-height:1;padding-top:clamp(36px,4.5vw,64px)}
+h2{font-size:clamp(34px,3.6vw,52px);line-height:1.06}
+.k{display:block;color:var(--green);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+.top{padding-bottom:clamp(48px,5.6vw,80px)}
+.eyebrow{display:none;padding-top:28px}
+.eyebrow+h1{padding-top:clamp(36px,4.5vw,64px)}
+.sub{font-size:clamp(19px,1.75vw,25px);line-height:1.4;max-width:820px;margin-top:clamp(20px,2.2vw,32px);color:var(--mid)}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.2vw,28px);margin-top:clamp(28px,3.2vw,48px)}
+.door{display:block;background:var(--grey);border:3px solid var(--lime);border-radius:26px;padding:clamp(22px,2.6vw,38px)}
+.door:hover{background:#eeeef1}
+.door b{display:block;font-weight:800;letter-spacing:-.04em;font-size:clamp(34px,4.4vw,64px);line-height:1.02}
+.door span{display:block;margin-top:10px;color:var(--soft);font-size:clamp(16px,1.3vw,19px)}
+.disc{margin-top:clamp(26px,3vw,40px);border-left:3px solid var(--lime);padding-left:18px;font-size:16px;color:var(--soft);max-width:820px}
+.disc b{color:var(--ink)}
+section{padding-top:clamp(64px,7.2vw,104px);padding-bottom:clamp(64px,7.2vw,104px)}
+.grey{background:var(--grey)}
+.lede{font-size:clamp(19px,1.6vw,23px);max-width:820px;margin-top:16px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.grp{font-size:clamp(24px,2.2vw,30px);letter-spacing:-.03em;margin-top:clamp(40px,4.5vw,60px);padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid .card.a3-2{grid-column:span 2}.grid .card.a3-3{grid-column:1/-1}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 26px 28px;display:flex;flex-direction:column}
+.tagrow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:22px}
+.tag{font-weight:800;letter-spacing:-.03em;font-size:clamp(24px,2.1vw,30px);line-height:1.05}
+.badge{flex:none;background:var(--lime);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--ink);white-space:nowrap}
+.card h3{font-size:clamp(20px,1.6vw,23px);line-height:1.2;margin-top:6px;letter-spacing:-.02em}
+.card p{color:var(--soft);margin-top:12px;font-size:17px;line-height:1.5}
+.card p.down{color:var(--ink);border-top:1px solid var(--line2);padding-top:12px;margin-top:16px}
+.card p.down b{font-weight:800}
+.card p.note{font-size:15px}
+.card p.altlab{margin-top:16px;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.card a.alt{display:block;margin-top:8px;font-size:15px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.card .cpics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:20px}
+.card .cpics img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.card img.cpic{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 52%;border-radius:16px;margin-bottom:20px}
+.free{display:inline-block;margin-left:12px;font-size:13px;font-weight:700;color:var(--soft,#5b5f66)}
+@media(max-width:420px){.free{display:block;margin:10px 0 0}}
+.go{margin-top:auto;padding-top:22px}
+.b2{display:block;width:100%;text-align:center;font:800 17px Archivo,"Segoe UI",Arial,sans-serif;padding:14px 22px;background:var(--ink);color:#fff;border:0;border-radius:999px;cursor:pointer}
+.b2.y{background:var(--lime);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.b2:hover{filter:brightness(1.08)}
+.card.ask{background:var(--lime);border-color:var(--ink);border-width:2px;justify-content:center}
+.card.ask .k{color:var(--ink)}
+.card.more{background:var(--ink)!important;border-color:var(--ink)!important}.card.more h3,.card.more p{color:#fff!important}.card.more .k{color:var(--lime)!important}
+.card.ask h3{font-size:clamp(30px,2.9vw,42px);letter-spacing:-.03em;line-height:1.05;margin-top:10px}
+.card.ask p{color:var(--ink);font-weight:600}
+.igrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.igrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gsub{color:var(--soft);font-size:18px;line-height:1.5;margin-top:14px;max-width:820px}
+.idea{border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.art{aspect-ratio:16/10;background:var(--grey);background-image:linear-gradient(#e6e6ea 1px,transparent 1px),linear-gradient(90deg,#e6e6ea 1px,transparent 1px);background-size:22px 22px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.art span{background:#fff;border:1px dashed #9a9da3;color:var(--soft);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.ibody{padding:24px 26px 28px}
+.status{display:inline-block;background:var(--grey);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+.idea h3{font-size:clamp(23px,2vw,28px);line-height:1.12;margin-top:14px}
+.idea .lab{color:var(--green);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;margin-top:18px}
+.idea p{color:var(--soft);font-size:17px;line-height:1.5;margin-top:6px}
+.idea ul{list-style:none;margin-top:8px}
+.idea li{position:relative;padding:3px 0 3px 20px;font-size:17px;font-weight:600;line-height:1.35}
+.idea li:before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 1.5px var(--ink)}
+.idea .art.pics{aspect-ratio:auto;background-image:none;display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0;height:auto;min-height:0;background:var(--ink)}
+.idea .art.pics img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.idea p.mine{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-weight:700;font-size:15px}
+.idea .art.pics.one{grid-template-columns:1fr}
+.idea .art.pics.one img{aspect-ratio:8/5;object-fit:contain}
+.idea.ph{border-style:dashed;border-color:#c4c4ca}
+.idea.ph h3,.idea.ph p,.idea.ph li{color:#9a9da3}
+.idea.ph li:before{background:#e3e3e8;box-shadow:none}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:clamp(36px,4vw,56px)}
+.rule{border-top:3px solid var(--lime);padding-top:16px}
+.rule b{display:block;font-size:clamp(20px,1.6vw,23px);letter-spacing:-.02em;line-height:1.25}
+.rule p{color:var(--soft);margin-top:8px;font-size:17px}
+.finep{margin-top:28px;color:var(--soft);font-size:15px;max-width:900px}
+.tell .inner{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(28px,5.5vw,80px)}
+.tell .side p{margin-top:16px;color:var(--soft)}
+.tell .mail a{font-weight:800;color:var(--ink);border-bottom:3px solid var(--lime)}
+.ff{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.ff .w{grid-column:1/-1}
+.ff label.l{display:block;font-size:15px;font-weight:800;margin-bottom:6px}
+.ff input[type=text],.ff textarea{width:100%;background:#fff;border:1px solid #c4c4ca;border-radius:14px;padding:13px 14px;font:500 17px Archivo,"Segoe UI",Arial,sans-serif;color:var(--ink)}
+.ff textarea{min-height:120px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;border:1px solid #c4c4ca;border-radius:999px;padding:9px 18px;font-weight:700;font-size:16px;background:#fff}
+.chips input:checked+span{background:var(--lime);border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.chips input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.send{display:inline-block;width:auto;padding:15px 40px}
+.hp{position:absolute;left:-9999px}
+.re .inner{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,4vw,56px);align-items:center}
+.re p{font-size:clamp(18px,1.46vw,21px);margin-top:14px;max-width:720px;color:var(--mid)}
+.re .b2{width:auto;display:inline-block;padding:16px 34px;white-space:nowrap}
+footer{background:var(--grey);color:var(--soft);border-top:1px solid #e6e6ea;font-size:16px}
+footer .inner{padding-top:40px;padding-bottom:40px}
+.frow{display:flex;flex-wrap:wrap;gap:20px 44px;align-items:center;justify-content:space-between}
+.frow .brand img{height:clamp(40px,4.2vw,56px)}
+.who a,.who b{color:var(--ink);font-weight:700}
+.soc{display:flex;gap:16px;align-items:center}
+.soc img{display:block;width:34px;height:34px}
+.base{margin-top:26px;padding-top:22px;border-top:1px solid var(--line2);font-size:14px;line-height:1.5;max-width:1000px}
+@media (max-width:1040px){.grid,.igrid{grid-template-columns:1fr 1fr}.grid .card.ask{grid-column:auto}.grid .card.a2-2,.grid .card.lastodd{grid-column:1/-1}}
+@media (max-width:900px){nav ul li:not(.keep){display:none}.tell .inner,.re .inner,.ff,.rules{grid-template-columns:1fr}}
+@media (max-width:640px){.grid,.grid.g2,.igrid,.igrid.two,.doors{grid-template-columns:minmax(0,1fr)}.grid .card.ask,.grid .card.lastodd{grid-column:auto}.brand .div{font-size:10.5px;letter-spacing:.1em}}
+@media (max-width:640px){.brand .div{display:none}.eyebrow{display:block}.eyebrow+h1{padding-top:10px}}
+@media (max-width:420px){.brand img{height:30px}.cta{padding:7px 13px;font-size:15px}}
+@media (max-width:360px){.tagrow{flex-wrap:wrap;gap:8px}.brand img{height:25px}.cta{padding:6px 10px;font-size:13.5px}}
+</style>
+</head>
+<body id="top">
+
+<nav><div class="inner">
+  <a class="brand" href="#top"><img src="images/logo-white.svg" alt="Bailey &amp; Brooks" width="2740" height="582"><span class="div">Wheelchair Division</span></a>
+  <ul>
+    <li><a href="#gear">Things I Use</a></li>
+    <li><a href="#ideas">Things I've Made</a></li>
+    <li><a href="https://baileyandbrooks.com/">Real Estate</a></li>
+    <li class="keep"><a class="cta" href="#tell">Tell Me What Works</a></li>
+  </ul>
+</div></nav>
+
+<header class="top"><div class="inner">
+  <span class="k eyebrow">Bailey &amp; Brooks | Wheelchair Division</span>
+  <h1>What I Use.<br>Every Day.</h1>
+  <p class="sub">20 years in a wheelchair. Things I use. Things I've made. Things I want to make. Things I want.</p>
+  <div class="doors">
+    <a class="door" href="#gear"><b>Things I Use</b><span>What has held up, and where it falls short.</span></a>
+    <a class="door" href="#ideas"><b>Things I've Made</b><span>And the things I want to make.</span></a>
+  </div>
+  <p class="disc"><b>Straight up:</b> on most links on this page, I earn a small percentage if you buy. It does not cost you anything extra. Where I make nothing, the product says so. A few companies have always supported me with gear, and those cards say so too. As an Amazon Associate I earn from qualifying purchases.</p>
+</div></header>
+
+<section class="grey" id="gear"><div class="inner">
+  <span class="k">The list</span>
+  <h2>Things I Use</h2>
+  <p class="lede">From the daily stuff to the fun stuff, with a little style in between. I will add to it as I find things worth adding.</p>
+  <h3 class="grp">Everyday</h3>
+  <div class="grid">
+    <article class="card">
+      <div class="tagrow"><span class="tag">Hands-Down Best Wheelchairs</span><span class="badge">My chair</span></div>
+      <span class="k">The chair</span>
+      <h3>HandsOnConcepts (HOC)</h3>
+      <p>Custom titanium wheelchairs, built for the person sitting in them. It is the chair I am in every day.</p>
+      <div class="go"><a class="b2 y" href="https://www.teamhoc.com/" target="_blank" rel="noopener">See It At HOC</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Seating Cushion</span><span class="badge">20 years</span></div>
+      <span class="k">The chair</span>
+      <h3>Roho Low Profile Cushion</h3>
+      <p>All around great cushion. I have used it for 20 years with no pressure sores. Low profile, so it doesn't move around below you too much, yet still gives good protection.</p><p class="down"><b>Downside:</b> it is air, and they do get pinholes.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0dhPbP2V" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Everyday Tires</span><span class="badge">The standard</span></div>
+      <span class="k">The chair</span>
+      <h3>Schwalbe Marathon Plus Tires</h3>
+      <p>Best tire for wheelchairs, hands down. Good lifespan. They don't leave as many tire marks and don't squeak as much on tile, wood, etc.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0bVVBt0y" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Tire Pump</span><span class="badge">For every wheel</span></div>
+      <span class="k">The chair</span>
+      <h3>Airmoto Tire Inflator</h3>
+      <p>Handy air compressor for all the wheels in my life.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0eeNgDdd" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Shower Chair</span><span class="badge">Cheap to replace</span></div>
+      <span class="k">The bathroom</span>
+      <h3>Drive Medical Padded Shower Chair</h3>
+      <p>Sturdy, padded and cheap. They are in showers, so they get dirty quick. Cheap enough to replace once it is beyond cleaning.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0fMNKeYr" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Padded Toilet Seat</span><span class="badge">No problems yet</span></div>
+      <span class="k">The bathroom</span>
+      <h3>Mayfair Elongated Toilet Seat</h3>
+      <p>Padded toilet seat to prevent pressure sores. Not the most padded, but better than nothing, and I have not had problems.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0i3paTWB" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Shower Head</span><span class="badge">A must</span></div>
+      <span class="k">The bathroom</span>
+      <h3>Rainfall Head With an Adjustable Arm</h3>
+      <p>A shower head with a handheld option is a must.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B07xZ420i" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Travel Shower Chair</span><span class="badge">Just ordered</span></div>
+      <span class="k">Travel</span>
+      <h3>Folding Travel Shower Chair</h3>
+      <p>Just ordered this and am looking forward to being comfortable showering while vacationing. I will report back once it has a few trips on it.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0hViAiJF" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Bowel Care</span><span class="badge">20 years</span></div>
+      <span class="k">Daily routine</span>
+      <h3>Magic Bullets</h3>
+      <p>I've used them for 20 years and it's just the way I do it.</p><p class="note">Over the counter. Go by the box and your own doctor.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0a4sy9Qp" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Catheters</span><span class="badge">Touch-free</span></div>
+      <span class="k">Daily routine</span>
+      <h3>Hollister Advance Plus</h3>
+      <p>A closed system. The catheter, the gel and the bag are all in one package, so you never touch the catheter itself.</p><p class="note">Catheters take a prescription in the US. Your doctor or your supplier sets you up.</p>
+      <div class="go"><a class="b2 y" href="https://www.hollister.com/en/products/continence-care-products/intermittent-catheters/gel-pre_lubricated/advance-plus-touch-free-intermittent-catheter-system" target="_blank" rel="noopener">See It At Hollister</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Power Add-On</span><span class="badge">My favorite</span></div>
+      <span class="k">Getting around</span>
+      <h3>Cheelcare Companion</h3>
+      <p>One of my favorite add-ons I have ever come across. It clips onto the front of a manual chair and turns it into a powered trike.</p><p class="note">Sold through Cheelcare and their dealers, not Amazon.</p>
+      <div class="go"><a class="b2 y" href="https://cheelcare.com/pages/companion-2023" target="_blank" rel="noopener">See It At Cheelcare</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card"><img class="cpic" src="images/gear/freewheel-creek.jpg" alt="Sitting in a wheelchair with a FreeWheel attached, in the middle of a shallow creek with mountains behind">
+      <div class="tagrow"><span class="tag">Off-Road Front Wheel</span><span class="badge">Goes anywhere</span></div>
+      <span class="k">Getting around</span>
+      <h3>FreeWheel Wheelchair Attachment</h3>
+      <p>Clamps onto the footrest and lifts the small front casters off the ground. Grass, gravel, dirt and, as you can see, creeks.</p>
+      <div class="go"><a class="b2 y" href="https://www.gofreewheel.com/" target="_blank" rel="noopener">See It At FreeWheel</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Back and Neck Massager</span><span class="badge">Best $20</span></div>
+      <span class="k">Body</span>
+      <h3>Trigger Point Massage Cane</h3>
+      <p>The best $20 you can spend.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/A0iWcr3CU" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Brodie Knob</span><span class="badge">Donuts approved</span></div>
+      <span class="k">Getting around</span>
+      <h3>Polar Snow Steering Wheel Spinner</h3>
+      <p>A Brodie knob makes driving easier. Turning, doing donuts, etc.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B09InMTu6" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Grabber</span><span class="badge">Reach it</span></div>
+      <span class="k">Around the house</span>
+      <h3>Telescopic Reacher Grabber</h3>
+      <p>Gotta be able to reach things sometimes.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B02Mt4b7E" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Hand Controls</span><span class="badge">Every day</span></div>
+      <span class="k">Getting around</span>
+      <h3>Universal Hand Control</h3>
+      <p>Everyday, reliable hand control for an everyday car, the Can-Am, an RV, etc.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B09W4VXcn" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card ask a3-2 a2-2">
+      <span class="k">Your turn</span>
+      <h3>What works for you?</h3>
+      <p>If you are in a chair and something has held up for you, tell me. I will try it, and if it earns a spot it goes on the list.</p>
+      <div class="go"><a class="b2" href="#tell">Tell Me About It</a></div>
+    </article>
+  </div>
+  <h3 class="grp">Style</h3>
+  <div class="grid g2">
+    <article class="card"><img class="cpic" src="images/gear/100-sunglasses.jpg" alt="Wearing 100% sunglasses at a ballgame with family">
+      <div class="tagrow"><span class="tag">Sunglasses</span><span class="badge">My favorite</span></div>
+      <span class="k">Eyes</span>
+      <h3>100% Legere Square</h3>
+      <p>My favorite glasses. 100% is a company that has always helped me.</p><p class="note">Amazon only carries this one. The rest of the colors are on the 100% site.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0eOvFVHN" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a><span class="free">100% has always supported me.</span></div>
+    </article>
+    <article class="card"><img class="cpic" src="images/gear/rockwell-watches.jpg" alt="Four men in suits and sunglasses showing their Rockwell watches" style="object-position:50% 62%">
+      <div class="tagrow"><span class="tag">Watch</span><span class="badge">Signature edition</span></div>
+      <span class="k">Wrist</span>
+      <h3>Rockwell Time</h3>
+      <p>Another company always supporting me. Mine is the custom Perseverance signature watch, which is discontinued.</p><p class="note">The button goes to one they make now, the 50mm Automatic Lincoln Edition.</p>
+      <div class="go"><a class="b2 y" href="https://rockwelltime.com/products/50mm-automatic-lincoln-edition-black-silver" target="_blank" rel="noopener">See It At Rockwell</a><span class="free">Rockwell has always supported me.</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Shoes</span><span class="badge">Cuz they are sick</span></div>
+      <span class="k">Feet</span>
+      <h3>Jordans</h3>
+      <p>Cuz Nikes are sick.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B0hLk5aj4" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Necklace</span><span class="badge">Every day</span></div>
+      <span class="k">Neck</span>
+      <h3>JAXXON Gold Crucifix Pendant</h3>
+      <p>My everyday necklace.</p><p class="note">Mine is on the 3mm Cuban chain, 26 inch.</p>
+      <div class="go"><a class="b2 y" href="https://jaxxon.com/products/crucifix-pendant-gold?Chain+Option%3A=Cuban+3mm&amp;Chain+Length%3A=2XL+%2826%22%29" target="_blank" rel="noopener">See It At JAXXON</a><span class="free">I make nothing on this one</span></div>
+    </article>
+  </div>
+  <h3 class="grp">The Fun Stuff</h3>
+  <div class="grid">
+    <article class="card">
+      <div class="tagrow"><span class="tag">Motorcycle</span><span class="badge">My bike</span></div>
+      <span class="k">Getting around</span>
+      <h3>Can-Am Spyder RT</h3>
+      <p>Two wheels up front and one in back, so it stands up on its own. It shifts with your thumb and finger, and it has reverse.</p><p class="note">The stock brake is a foot pedal. I run the ISCI hand brake, listed next.</p>
+      <div class="go"><a class="b2 y" href="https://can-am.brp.com/on-road/us/en/models/3-wheel-vehicles/touring/spyder-rt.html" target="_blank" rel="noopener">See It At Can-Am</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Hand Brake</span><span class="badge">On my Spyder</span></div>
+      <span class="k">Getting around</span>
+      <h3>ISCI Hand Brake for the Spyder RT</h3>
+      <p>This is the hand brake I use for the Can-Am. It is pretty much the only other modification needed to ride it.</p><p class="note">ISCI has you sign a hand brake waiver. Read it before you order.</p>
+      <div class="go"><a class="b2 y" href="https://isciride.com/collections/rt-brakes/" target="_blank" rel="noopener">See It At ISCI</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Folding Wheelchair</span><span class="badge">On the rack</span></div>
+      <span class="k">The chair</span>
+      <h3>Motion Composites Veloce</h3>
+      <p>This is the folding wheelchair I use for the Can-Am Spyder. Carbon fiber, so it is light, and it folds to fit on the rack.</p><p class="note">Ordered through a Motion Composites provider, not Amazon.</p>
+      <div class="go"><a class="b2 y" href="https://www.motioncomposites.com/en_us/products/wheelchairs/folding-wheelchairs/veloce" target="_blank" rel="noopener">See It At Motion Composites</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Offroad Car</span><span class="badge">My car</span></div>
+      <span class="k">Getting around</span>
+      <h3>Can-Am Maverick R</h3>
+      <p>A turbo side-by-side with an automatic transmission, so there is no clutch to work. Comes as a two-seater or a four-seater.</p><p class="note">Gas and brake are foot pedals from the factory. Plan on hand controls.</p>
+      <div class="go"><a class="b2 y" href="https://can-am.brp.com/off-road/us/en/models/sxs/sport/maverick-r.html#max-x-rs" target="_blank" rel="noopener">See It At Can-Am</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Handcycle</span><span class="badge">Newer than mine</span></div>
+      <span class="k">Racing</span>
+      <h3>Carbonbike Vento Pro</h3>
+      <p>This is the newer model of my handcycle. Carbon fiber frame, built to fit the rider.</p><p class="note">Ordered direct from Carbonbike after a fitting.</p>
+      <div class="go"><a class="b2 y" href="https://carbonbike-usa.com/new-carbonbike-vento-pro/" target="_blank" rel="noopener">See It At Carbonbike</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card">
+      <div class="tagrow"><span class="tag">Race Chair</span><span class="badge">Triathlon</span></div>
+      <span class="k">Racing</span>
+      <h3>Top End Eliminator NRG</h3>
+      <p>This is the race chair I use in triathlon. Carbon main beam and fork, built to fit the racer.</p><p class="note">Ordered direct from Top End after a fitting.</p>
+      <div class="go"><a class="b2 y" href="https://topendsportsllc.com/eliminator-nrg-racing-wheelchair-grry/" target="_blank" rel="noopener">See It At Top End</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card"><img class="cpic" src="images/gear/wetsuit-zipper-legs.jpg" alt="Wetsuit laid out on grass with a zipper running up the leg" style="object-position:50% 8%">
+      <div class="tagrow"><span class="tag">Wetsuit Zipper Legs</span><span class="badge">Almost a must</span></div>
+      <span class="k">Racing</span>
+      <h3>Leg zippers by Swell Stuff</h3>
+      <p>Almost a must as a paraplegic trying to put a wetsuit on and take it off. Zippers installed by Swell Stuff in Encinitas, CA.</p>
+      <div class="go"><a class="b2 y" href="https://swell-stuff.com/" target="_blank" rel="noopener">See It At Swell Stuff</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card"><img class="cpic" src="images/gear/krankcycle.jpg" alt="Matrix Krankcycle hand-crank trainer set up in a garage, with race medals on the wall behind it" style="object-position:50% 55%">
+      <div class="tagrow"><span class="tag">Arm Trainer</span><span class="badge">In my garage</span></div>
+      <span class="k">Training</span>
+      <h3>Matrix Johnny G Krankcycle</h3>
+      <p>A hand-crank trainer you can roll a wheelchair right up to. This is the one in my garage.</p><p class="note">Hard to find new. The button goes to a used one for sale, so it may be gone by the time you look.</p>
+      <div class="go"><a class="b2 y" href="https://www.dotmed.com/listing/recreational-and-fitness-equipment/matrix/johnny-g-krankcycle-wheelchair-ergometer/6005148" target="_blank" rel="noopener">See A Used One</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card"><img class="cpic" src="images/gear/pickleball-paddle.jpg" alt="Red Graphite Z5 pickleball paddle with a lengthened, wrapped handle" style="object-position:50% 50%;aspect-ratio:3/4">
+      <div class="tagrow"><span class="tag">Pickleball Paddle</span><span class="badge">Longer handle</span></div>
+      <span class="k">Pickleball</span>
+      <h3>Graphite Z5 Wide Body</h3>
+      <p>I modified the paddle handle to make it longer.</p><p class="note">The one on Amazon comes with the stock handle. The longer handle is my own modification.</p>
+      <div class="go"><a class="b2 y" href="https://link.amazon/B062nlu2I" target="_blank" rel="noopener sponsored nofollow">See It On Amazon</a></div>
+    </article>
+    <article class="card"><div class="cpics"><img src="images/gear/blumil-side.jpg" alt="Seated Segway with off-road tires and a padded seat, side view"><img src="images/gear/blumil-front.jpg" alt="Seated Segway with off-road tires, front view"></div>
+      <div class="tagrow"><span class="tag">Seated Segway</span><span class="badge">Beach and desert</span></div>
+      <span class="k">Getting around</span>
+      <h3>Blumil Kit on a Segway</h3>
+      <p>A Segway you sit on. This is what I take to the beach, the desert and anywhere else a chair will not go.</p><p class="note">Mine is a Blumil kit, and I am not sure they still sell it. The button goes to the most similar one I can find for sale in the US.</p>
+      <div class="go"><a class="b2 y" href="https://livingspinal.com/power-assists-and-handcycles/going-seated-segway/" target="_blank" rel="noopener">See A Similar One</a><span class="free">I make nothing on this one</span><p class="altlab">Other places to look</p><a class="alt" href="https://www.2kerr.com/en/balance-wheelchairs/bi-go-balance-wheelchair" target="_blank" rel="noopener">Bi-Go by 2KERR, in the Netherlands</a><a class="alt" href="https://blumil.com/blumil-kit" target="_blank" rel="noopener">Blumil, the kit I have</a><a class="alt" href="https://www.ebay.com/itm/188118452918" target="_blank" rel="noopener">A used Blumil on eBay</a></div>
+    </article>
+    <article class="card"><div class="cpics"><img src="images/gear/golf-from-chair.jpg" alt="Holding a golf iron out from a wheelchair"><img src="images/gear/golf-iron.jpg" alt="Golf iron laid flat on a garage floor"></div>
+      <div class="tagrow"><span class="tag">Golf Clubs</span><span class="badge">Seated golf</span></div>
+      <span class="k">Golf</span>
+      <h3>Bang Golf Irons</h3>
+      <p>The club head lie is made for better ball contact from a seat. The only company I have found that makes this.</p><p class="note">Right-handed only. (Sorry DB)</p>
+      <div class="go"><a class="b2 y" href="https://www.banggolf.com/irons/ITB" target="_blank" rel="noopener">See It At Bang Golf</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card more ask a3-1 a2-1">
+      <span class="k">More coming</span>
+      <h3>Got a toy that works from a chair?</h3>
+      <p>Bikes, cars, boats, whatever gets you out there. Tell me what you run and how you set it up.</p>
+      <div class="go"><a class="b2 y" href="#tell">Tell Me About It</a></div>
+    </article>
+  </div>
+  <h3 class="grp" id="want">Things I Want</h3>
+  <p class="gsub">Things I want and can not afford yet. I do not own these, so I can not vouch for them the way I can for the rest.</p>
+  <div class="grid">
+    <article class="card">
+      <div class="tagrow"><span class="tag">Wheelchair Accessible RV</span><span class="badge">I wish</span></div>
+      <span class="k">Getting around</span>
+      <h3>Newmar Mobility Lineup</h3>
+      <p>Motorhomes built wheelchair accessible at the factory, not converted after. A lift to get in, wider hallways and a roll-in shower.</p>
+      <div class="go"><a class="b2 y" href="https://www.newmarcorp.com/wheelchair-accessible/" target="_blank" rel="noopener">See It At Newmar</a><span class="free">I make nothing on this one</span></div>
+    </article>
+    <article class="card more ask a3-2 a2-1">
+      <span class="k">Still looking</span>
+      <h3>What do you want?</h3>
+      <p>A wheelchair lift for a boat. A golf cart. I am still hunting for the good ones. If you have found one that works from a chair, tell me.</p>
+      <div class="go"><a class="b2 y" href="#tell">Tell Me About It</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="ideas"><div class="inner">
+  <span class="k">Built by hand</span>
+  <h2>Things I've Made</h2>
+    <p class="lede">Hand built, one at a time. They work, and they need refining.</p>
+  <div class="igrid">
+    <article class="idea">
+      <div class="art pics"><img src="images/ideas/swim-brace-new.jpg" alt="Hand made swim brace, two white molded pieces joined with black straps" loading="lazy"><img src="images/ideas/swim-brace-used.jpg" alt="The same swim brace after plenty of use" loading="lazy"></div>
+      <div class="ibody">
+        <span class="status">Hand made</span>
+        <h3>Swim brace</h3>
+        <p class="lab">What it is</p>
+        <p>It straps my legs together and straight to reduce drag in the water. I use it for laps, open water and triathlon.</p>
+        <p class="lab">What needs refining</p>
+        <ul><li>It could be refined into an actual product</li><li>Right now it is a 3 inch PVC pipe cut in two</li></ul>
+      </div>
+    </article>
+    <article class="idea">
+      <div class="art pics"><img src="images/ideas/spyder-rack-loaded.jpg" alt="Wheelchair loaded on the rack on a Can-Am Spyder" loading="lazy"><img src="images/ideas/spyder-rack-empty.jpg" alt="The empty rack mounted on a Can-Am Spyder" loading="lazy"></div>
+      <div class="ibody">
+        <span class="status">Built. 1 of 1.</span>
+        <h3>Wheelchair rack for the Can-Am Spyder</h3>
+        <p class="lab">What it is</p>
+        <p>One of my inventions. A rack that carries my wheelchair on the side of the Spyder. Custom made.</p>
+        <p class="lab">What is next</p>
+        <ul><li>Only one exists, and it is on my bike</li><li>I would like to produce more</li></ul>
+      </div>
+    </article>
+    <article class="idea">
+      <div class="art pics one"><img src="images/ideas/paddle-handle.jpg" alt="Pickleball paddle with a lengthened, wrapped handle" loading="lazy"></div>
+      <div class="ibody">
+        <span class="status">Modified</span>
+        <h3>Longer pickleball paddle handle</h3>
+        <p class="lab">What it is</p>
+        <p>I modified the handle on my pickleball paddle to make it longer.</p>
+        <p class="lab">Where it stands</p>
+        <ul><li>One paddle, done by hand</li><li>The paddle itself is under The Fun Stuff</li></ul>
+      </div>
+    </article>
+  </div>
+  <h3 class="grp" id="make">Things I Want To Make</h3>
+  <p class="gsub">Things I would like to see built, or made better. I am putting them out in the open in hopes they get built someday. Maybe not by me. If you can run with one, run.</p>
+  <div class="igrid two">
+    <article class="idea">
+      <div class="art pics one"><img src="images/ideas/catheter-bag-drain.jpg" alt="Catheter collection bag with a drain fitted at the bottom" loading="lazy"></div>
+      <div class="ibody">
+        <span class="status">Idea. Not produced.</span>
+        <h3>Catheter bag you can drain</h3>
+        <p class="lab">The idea</p>
+        <p>This gives you the option to drain directly from the collection bag, without having to drain it after. It is just an idea to make an existing system that I use every day better.</p>
+        <p class="lab">Where it stands</p>
+        <ul><li>Not produced, and not being produced</li><li>I think the idea is good</li><li>It just needs to be refined</li></ul>
+      </div>
+    </article>
+    <article class="idea">
+      <div class="art"><span>Rendering goes here</span></div>
+      <div class="ibody">
+        <span class="status">Concept</span>
+        <h3>A better front power add-on</h3>
+        <p class="lab">The problem</p>
+        <p>The clip-on power units that turn a manual chair into a trike are one of the best things I own. They still run out of steam on hills, on rough ground and on long days.</p>
+        <p class="lab">What I would build</p>
+        <ul><li>Air tire</li><li>Disc brake</li><li>Interchangeable battery</li><li>American made</li></ul>
+      </div>
+    </article>
+  </div>
+  <div class="rules">
+    <div class="rule"><b>Take it.</b><p>Everything under Things I Want To Make is free to use. Build it, sell it, improve it.</p></div>
+    <div class="rule"><b>Make it better.</b><p>If you see a smarter way to do it, send it over and I will add it.</p></div>
+    <div class="rule"><b>Tell me.</b><p>If you build one, I want to see it and show it here.</p></div>
+  </div>
+  <p class="finep">The things I want to make are concepts, not tested designs, and the things I've made are one-offs built for me. Nothing here has been engineered or safety checked. If you build or use one, that is on you.</p>
+</div></section>
+
+<section class="grey tell" id="tell"><div class="inner">
+  <div class="side">
+    <span class="k">Your turn</span>
+    <h2>Tell Me What Works.</h2>
+    <p>A product that has held up for you, or an idea you want to see built. Send it over. If it earns a spot, it goes on the page.</p>
+    <p class="mail">Rather email? <a href="mailto:info@baileyandbrooks.com">info@baileyandbrooks.com</a></p>
+  </div>
+  <form action='/thanks' class='ff' method='POST' name='wheelchair-suggestion'>
+    <input type="hidden" name="form-name" value="wheelchair-suggestion"><p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <div class="w"><span class="l" style="display:block;font-size:15px;font-weight:800;margin-bottom:8px">This is</span>
+      <div class="chips">
+        <label><input type="radio" name="type" value="A product that works" checked><span>A product that works</span></label>
+        <label><input type="radio" name="type" value="An idea to build"><span>An idea to build</span></label>
+      </div></div>
+    <div><label class="l" for="s-name">Your name</label><input type="text" id="s-name" name="name" autocomplete="name"></div>
+    <div><label class="l" for="s-email">Your email, if you want a reply</label><input type="text" id="s-email" name="email" inputmode="email" autocomplete="email"></div>
+    <div class="w"><label class="l" for="s-product">What is it?</label><input type="text" id="s-product" name="product" required placeholder="Name of the product or the idea"></div>
+    <div class="w"><label class="l" for="s-link">Link to it, if you have one</label><input type="text" id="s-link" name="product-link" inputmode="url" placeholder="Paste a link from Amazon or anywhere else"></div>
+    <div class="w"><label class="l" for="s-why">Why does it work, or why should it exist?</label><textarea id="s-why" name="why-it-works"></textarea></div>
+    <div class="w"><button class="b2 y send" type="submit">Send It</button></div>
+  </form>
+</div></section>
+
+<section class="re"><div class="inner">
+  <div>
+    <h2>Buying, selling or leasing real estate?</h2>
+    <p>Same guy. Bailey &amp; Brooks, Home Of The 1% Commission&trade;. San Diego County and Riverside County.</p>
+  </div>
+  <a class="b2" href="https://baileyandbrooks.com/">Go To Bailey &amp; Brooks</a>
+</div></section>
+
+<footer><div class="inner">
+  <div class="frow">
+    <a class="brand" href="#top"><img src="images/logo-white.svg" alt="Bailey &amp; Brooks" width="2740" height="582"><span class="div">Wheelchair Division</span></a>
+    <div class="who"><a href="mailto:info@baileyandbrooks.com">info@baileyandbrooks.com</a></div>
+    <div class="soc"><a href="https://www.instagram.com/baileyandbrooksco/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/social/instagram.svg" alt="Instagram" width="34" height="34"></a><a href="https://www.facebook.com/baileyandbrooksco" target="_blank" rel="noopener" aria-label="Facebook"><img src="images/social/facebook.png" alt="Facebook" width="34" height="34"></a></div>
+  </div>
+  <p class="base">These are products I use myself. Nothing on this page is medical advice. As an Amazon Associate I earn from qualifying purchases.</p>
+</div></footer>
+
+</body>
+</html>
